@@ -1,5 +1,8 @@
 # Proper Finish (preview)
 
-A test version of a tool for a deck refinishing company. The customers and prices are made up and nothing is saved or sent.
+Two test versions of a site and job tool for a deck refinishing company. The customers and prices are made up and nothing is saved or sent.
 
-[Open the preview](https://adamqjsmith.github.io/proper-finish-preview/)
+| | Site | How it works, with videos |
+| --- | --- | --- |
+| Version A, the simple one | [Open](https://adamqjsmith.github.io/proper-finish-preview/a/) | [Watch](https://adamqjsmith.github.io/proper-finish-preview/a/doc/) |
+| Version B, the bigger one | [Open](https://adamqjsmith.github.io/proper-finish-preview/b/) | [Watch](https://adamqjsmith.github.io/proper-finish-preview/b/doc/) |
