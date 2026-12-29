@@ -6,5 +6,5 @@ Two test versions of a site and job tool for a deck refinishing company. The cus
 
 | | Site | How it works, with videos |
 | --- | --- | --- |
-| Version A, the simple one | [Open](https://adamqjsmith.github.io/proper-finish-preview/a/) | [Watch](https://adamqjsmith.github.io/proper-finish-preview/a/doc/) |
-| Version B, the bigger one | [Open](https://adamqjsmith.github.io/proper-finish-preview/b/) | [Watch](https://adamqjsmith.github.io/proper-finish-preview/b/doc/) |
+| Version A, close to the site today | [Open](https://adamqjsmith.github.io/proper-finish-preview/a/) | [Watch](https://adamqjsmith.github.io/proper-finish-preview/a/doc/) |
+| Version B, built around the phone | [Open](https://adamqjsmith.github.io/proper-finish-preview/b/) | [Watch](https://adamqjsmith.github.io/proper-finish-preview/b/doc/) |
